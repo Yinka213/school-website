@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.hero{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 100%;
+    height: 200%;
+}
+.main-titile{
+    margin: 2rem 4rem;
+    margin-right: auto;
+}
+h1{
+    font-size: 4rem;
+    color: rgb(8, 8, 58);
+}
+.main-paragrapgh{
+    font-size: 1.6rem;
+    width: 80%;
+    margin: 1rem 0;
+}
+button{
+    border-radius: 1rem;
+    padding: 1.5rem;
+    font-size: 1rem;
+}
+button:hover{
+    background-color:rgba(8, 8, 58, 0.4);
+}
+.button-1{
+    border: none;
+    background-color: rgb(8, 8, 58);
+    color: white;
+    margin-right: 0.8rem;
+}
+.button-2{
+    border: 1px solid rgb(8, 8, 58);
+}
+.main-image{
+    width: 100%;
+}
+
+
+
+
+.about-school{
+    background-color: white;
+    display: flex; 
+    gap: 3rem;
+    padding: 3rem 5rem;
+}
+.about-image{
+    border-radius: 20px;
+    width: 100%;
+}
+.col-text{
+    width: 270%;
+    padding-top: 1.2rem;
+}
+h2{
+    font-size: 2.5rem;
+    color: rgb(8, 8, 58);
+}
+.about-paragrapgh{
+    font-size: 1.2rem;
+    width: 80%;
+    margin: 1rem 0;
+}
+ul{
+    list-style: inside;
+    list-style-type: circle;
+    font-size: 1.2rem;
+    font-weight: 640;
+    line-height: 3rem;
+}
+
+
+
+
+.academic-programs{
+    background-color: white;
+    padding: 0.5rem 5rem;
+}
+.program-title{
+    text-align: center;
+}
+.icon-program{
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+.col-icon-program{
+    border: 0.1px solid rgb(192, 191, 191);
+    border-radius: 1rem;
+    width: 15rem;
+    background-color: rgba(240, 248, 255,0.4);
+    padding: 2.5rem;
+    text-align: center;
+}
+.fa-solid{
+    font-size: 5rem;
+    color: rgb(158, 188, 213);
+}
+.icon-paragrapgh{
+    font-size: 1.2rem;
+}
+
+
+
+.year-program{
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 1rem;
+    padding: 0.5rem 5rem;
+}
+.col-h3-program{
+    border: 0.1px solid rgb(192, 191, 191);
+    border-radius: 1rem;
+    width: 18rem;
+    background-color: rgba(240, 248, 255,0.4);
+    padding: 2.5rem;
+    text-align: center;
+}
+h3{
+    font-size: 3rem;
+    color: rgb(8, 8, 58);
+}
+.year-paragrapgh{
+    font-size: 1.2rem;
+}
+
+
+.parent-comment{
+    display: flex;
+    width: 85%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.parent-image{
+    width: 8rem;
+    height: 8rem;
+    border-radius: 100%;
+}
+.parent-text{
+    margin: 5rem;
+    width: 60%;
+    font-size: large;
+}
+.parent-name{
+    padding-top: 1rem;
+    text-align: right;
+}
+
+.ending{
+    width: 80%;
+    margin: 0 auto;
+
+}
+.button-3{
+    border: none;
+    background-color: rgb(8, 8, 58);
+    color: white;
+    margin: 1.5rem 0;
+}
+
+footer{
+    height: 5rem;
+    background-color: rgb(8, 8, 58);
+}
+@media only screen and (max-width:768px) {
+    .hero{
+    display: block;
+    margin: auto;
+}
+.main-titile{
+    margin: 1rem 2rem;
+}
+h1{
+    font-size: 2rem;
+}
+.main-paragrapgh{
+    font-size: 1rem;
+    width: 90%;
+}
+button{
+    border-radius: 0.5rem;
+    padding: 0.7rem;
+    font-size: 0.6rem;
+}
+.button-1{
+    margin-right: 0.5rem;
+}
+.main-image{
+    width: 100%;
+}
+
+.about-school{
+    background-color: white;
+    display: block; 
+    padding: 1rem 1.5rem;
+}
+.about-image{
+    border-radius: 15px;
+    width: 100%;
+}
+.col-text{
+    width: 100%;
+    padding-top: 0.5rem;
+}
+h2{
+    font-size: 1.8rem;
+}
+.about-paragrapgh{
+    font-size: 0.95rem;
+    width: 100%;
+}
+ul{
+    font-size: 1rem;
+    line-height: 2rem;
+}
+.academic-programs{
+    padding: 0 0;
+}
+.program-title{
+    font-size: 1.5rem;
+    text-align: center;
+}
+.icon-program{
+    display: block;
+}
+.col-icon-program{
+    margin: 0 auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.year-program{
+    display: block;
+    margin: 0 auto;
+    place-items: center;
+}
+.col-h3-program{
+    margin: 1rem 0;
+}
+h3{
+    font-size: 2.5rem;
+    color: rgb(8, 8, 58);
+}
+.year-paragrapgh{
+    font-size: 1rem;
+}
+.parent-comment{
+    width: 95%;
+}
+.parent-image{
+    width: 5rem;
+    height: 5rem;
+    margin-left: 1rem;
+}
+.parent-text{
+    margin: 1rem;
+    width: 100%;
+    font-size: 10px;
+}
+.parent-comment-write{
+    width: 90%;
+}
+.ending{
+    width: 90%;
+    margin: 0 auto;
+}
+.ending-title{
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+.button-3{
+    border: none;
+    background-color: rgb(8, 8, 58);
+    color: white;
+    margin: 1rem 0;
+}
+footer{
+    height: 2rem;
+}
+}
